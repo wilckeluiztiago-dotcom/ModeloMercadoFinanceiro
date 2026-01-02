@@ -1,0 +1,173 @@
+[2026-01-02 15:35:25] [INFO] [SuperModeloFinanceiro] - Sistema de Logging inicializado com sucesso.
+[2026-01-02 15:35:52] [INFO] [SuperModeloFinanceiro] - Sistema de Logging inicializado com sucesso.
+[2026-01-02 15:35:56] [INFO] [SuperModeloFinanceiro] - Sistema de Logging inicializado com sucesso.
+[2026-01-02 15:35:56] [INFO] [SuperModeloFinanceiro] - Gerando gráficos detalhados do sistema...
+[2026-01-02 15:35:56] [INFO] [SuperModeloFinanceiro] - Plotando Profundidade do LOB...
+[2026-01-02 15:35:56] [INFO] [SuperModeloFinanceiro] - Inicializando ProcessadorLOB...
+[2026-01-02 15:35:56] [WARNING] [SuperModeloFinanceiro] - Arquivo LOB /home/luiztiagowilcke188/Área de trabalho/ModeloMercadoFinanceiro/data/lob_data.csv não encontrado. Gerando dados sintéticos.
+[2026-01-02 15:35:56] [INFO] [SuperModeloFinanceiro] - Gerando dados LOB sintéticos...
+[2026-01-02 15:35:57] [INFO] [SuperModeloFinanceiro] - [ProcessadorLOB] Validação concluída. Shape: (5000, 57)
+[2026-01-02 15:35:57] [INFO] [SuperModeloFinanceiro] - Plotando Mapa de Calor de Atenção...
+[2026-01-02 15:35:57] [INFO] [SuperModeloFinanceiro] - Plotando Distribuição de Recompensas...
+[2026-01-02 15:35:58] [INFO] [SuperModeloFinanceiro] - Plotando Superfície de Hedge...
+[2026-01-02 15:35:58] [INFO] [SuperModeloFinanceiro] - Todos os gráficos avançados foram gerados na pasta 'results'.
+[2026-01-02 15:36:20] [INFO] [SuperModeloFinanceiro] - Sistema de Logging inicializado com sucesso.
+[2026-01-02 15:36:20] [INFO] [SuperModeloFinanceiro] - ============================================================
+[2026-01-02 15:36:20] [INFO] [SuperModeloFinanceiro] -    INICIANDO SUPER MODELO DE MercadoFinanceiro (Agentes RL)
+[2026-01-02 15:36:20] [INFO] [SuperModeloFinanceiro] - ============================================================
+[2026-01-02 15:36:20] [INFO] [SuperModeloFinanceiro] - >>> FASE 1: TREINAMENTO <<<
+[2026-01-02 15:36:20] [INFO] [SuperModeloFinanceiro] - Iniciando Pipeline de Treinamento...
+[2026-01-02 15:36:20] [INFO] [SuperModeloFinanceiro] - Sementes de reprodutibilidade definidas para: 42
+[2026-01-02 15:36:20] [INFO] [SuperModeloFinanceiro] - Etapa 1: Carregamento de Dados
+[2026-01-02 15:36:20] [INFO] [SuperModeloFinanceiro] - Inicializando ProcessadorLOB...
+[2026-01-02 15:36:20] [WARNING] [SuperModeloFinanceiro] - Arquivo LOB /home/luiztiagowilcke188/Área de trabalho/ModeloMercadoFinanceiro/data/lob_data.csv não encontrado. Gerando dados sintéticos.
+[2026-01-02 15:36:20] [INFO] [SuperModeloFinanceiro] - Gerando dados LOB sintéticos...
+[2026-01-02 15:36:21] [INFO] [SuperModeloFinanceiro] - [ProcessadorLOB] Validação concluída. Shape: (5000, 57)
+[2026-01-02 15:36:21] [INFO] [SuperModeloFinanceiro] - Calculando indicadores técnicos na coluna: mid_price
+[2026-01-02 15:36:21] [INFO] [SuperModeloFinanceiro] - Etapa 2: Inicialização do Ambiente
+[2026-01-02 15:36:21] [INFO] [SuperModeloFinanceiro] - Ambiente de Mercado iniciado. Steps totais: 4800
+[2026-01-02 15:36:21] [INFO] [SuperModeloFinanceiro] - Etapa 3: Inicialização do Agente (Transformer + PPO)
+[2026-01-02 15:36:21] [INFO] [SuperModeloFinanceiro] - Inicializando Agente Base: Obs=(60, 67), Actions=3
+[2026-01-02 15:36:21] [CRITICAL] [SuperModeloFinanceiro] - Erro fatal na execução principal: empty(): argument 'size' failed to unpack the object at pos 2 with error "type must be tuple of ints,but got tuple"
+[2026-01-02 15:36:24] [INFO] [SuperModeloFinanceiro] - Sistema de Logging inicializado com sucesso.
+[2026-01-02 15:36:24] [INFO] [SuperModeloFinanceiro] - Gerando gráficos detalhados do sistema...
+[2026-01-02 15:36:24] [INFO] [SuperModeloFinanceiro] - Plotando Profundidade do LOB...
+[2026-01-02 15:36:24] [INFO] [SuperModeloFinanceiro] - Inicializando ProcessadorLOB...
+[2026-01-02 15:36:24] [WARNING] [SuperModeloFinanceiro] - Arquivo LOB /home/luiztiagowilcke188/Área de trabalho/ModeloMercadoFinanceiro/data/lob_data.csv não encontrado. Gerando dados sintéticos.
+[2026-01-02 15:36:24] [INFO] [SuperModeloFinanceiro] - Gerando dados LOB sintéticos...
+[2026-01-02 15:36:24] [INFO] [SuperModeloFinanceiro] - [ProcessadorLOB] Validação concluída. Shape: (5000, 57)
+[2026-01-02 15:36:25] [INFO] [SuperModeloFinanceiro] - Plotando Mapa de Calor de Atenção...
+[2026-01-02 15:36:25] [INFO] [SuperModeloFinanceiro] - Plotando Distribuição de Recompensas...
+[2026-01-02 15:36:25] [INFO] [SuperModeloFinanceiro] - Plotando Superfície de Hedge...
+[2026-01-02 15:36:26] [INFO] [SuperModeloFinanceiro] - Todos os gráficos avançados foram gerados na pasta 'results'.
+[2026-01-02 15:36:55] [INFO] [SuperModeloFinanceiro] - Sistema de Logging inicializado com sucesso.
+[2026-01-02 15:36:55] [INFO] [SuperModeloFinanceiro] - ============================================================
+[2026-01-02 15:36:55] [INFO] [SuperModeloFinanceiro] -    INICIANDO SUPER MODELO DE MercadoFinanceiro (Agentes RL)
+[2026-01-02 15:36:55] [INFO] [SuperModeloFinanceiro] - ============================================================
+[2026-01-02 15:36:55] [INFO] [SuperModeloFinanceiro] - >>> FASE 1: TREINAMENTO <<<
+[2026-01-02 15:36:55] [INFO] [SuperModeloFinanceiro] - Iniciando Pipeline de Treinamento...
+[2026-01-02 15:36:55] [INFO] [SuperModeloFinanceiro] - Sementes de reprodutibilidade definidas para: 42
+[2026-01-02 15:36:55] [INFO] [SuperModeloFinanceiro] - Etapa 1: Carregamento de Dados
+[2026-01-02 15:36:55] [INFO] [SuperModeloFinanceiro] - Inicializando ProcessadorLOB...
+[2026-01-02 15:36:55] [WARNING] [SuperModeloFinanceiro] - Arquivo LOB /home/luiztiagowilcke188/Área de trabalho/ModeloMercadoFinanceiro/data/lob_data.csv não encontrado. Gerando dados sintéticos.
+[2026-01-02 15:36:55] [INFO] [SuperModeloFinanceiro] - Gerando dados LOB sintéticos...
+[2026-01-02 15:36:55] [INFO] [SuperModeloFinanceiro] - [ProcessadorLOB] Validação concluída. Shape: (5000, 57)
+[2026-01-02 15:36:55] [INFO] [SuperModeloFinanceiro] - Calculando indicadores técnicos na coluna: mid_price
+[2026-01-02 15:36:56] [INFO] [SuperModeloFinanceiro] - Etapa 2: Inicialização do Ambiente
+[2026-01-02 15:36:56] [INFO] [SuperModeloFinanceiro] - Ambiente de Mercado iniciado. Steps totais: 4800
+[2026-01-02 15:36:56] [INFO] [SuperModeloFinanceiro] - Etapa 3: Inicialização do Agente (Transformer + PPO)
+[2026-01-02 15:36:56] [INFO] [SuperModeloFinanceiro] - Inicializando Agente Base: Obs=(60, 67), Actions=3
+[2026-01-02 15:36:57] [INFO] [SuperModeloFinanceiro] - Codificação Posicional inicializada: d_model=128, max_len=60
+[2026-01-02 15:36:57] [INFO] [SuperModeloFinanceiro] - Multi-Head Attention inicializada: 4 cabeças, d_head=32
+[2026-01-02 15:36:57] [INFO] [SuperModeloFinanceiro] - Multi-Head Attention inicializada: 4 cabeças, d_head=32
+[2026-01-02 15:36:57] [INFO] [SuperModeloFinanceiro] - Multi-Head Attention inicializada: 4 cabeças, d_head=32
+[2026-01-02 15:36:57] [INFO] [SuperModeloFinanceiro] - Transformer Encoder criado: 3 camadas, input_dim=67 -> d_model=128
+[2026-01-02 15:36:57] [INFO] [SuperModeloFinanceiro] - Agregador de Features inicializado. Input Total: 136 -> Output: 512
+[2026-01-02 15:36:57] [INFO] [SuperModeloFinanceiro] - Transformer Policy construída com sucesso.
+[2026-01-02 15:36:57] [INFO] [SuperModeloFinanceiro] - Etapa 4: Loop de Treinamento
+[2026-01-02 15:41:46] [INFO] [SuperModeloFinanceiro] - Sistema de Logging inicializado com sucesso.
+[2026-01-02 15:41:47] [INFO] [SuperModeloFinanceiro] - ============================================================
+[2026-01-02 15:41:47] [INFO] [SuperModeloFinanceiro] -    INICIANDO SUPER MODELO DE MercadoFinanceiro (Agentes RL)
+[2026-01-02 15:41:47] [INFO] [SuperModeloFinanceiro] - ============================================================
+[2026-01-02 15:41:47] [INFO] [SuperModeloFinanceiro] - >>> FASE 1: TREINAMENTO <<<
+[2026-01-02 15:41:47] [INFO] [SuperModeloFinanceiro] - Iniciando Pipeline de Treinamento...
+[2026-01-02 15:41:47] [INFO] [SuperModeloFinanceiro] - Sementes de reprodutibilidade definidas para: 42
+[2026-01-02 15:41:47] [INFO] [SuperModeloFinanceiro] - Etapa 1: Carregamento de Dados
+[2026-01-02 15:41:47] [INFO] [SuperModeloFinanceiro] - Inicializando ProcessadorLOB...
+[2026-01-02 15:41:47] [WARNING] [SuperModeloFinanceiro] - Arquivo LOB /home/luiztiagowilcke188/Área de trabalho/ModeloMercadoFinanceiro/data/lob_data.csv não encontrado. Gerando dados sintéticos.
+[2026-01-02 15:41:47] [INFO] [SuperModeloFinanceiro] - Gerando dados LOB sintéticos...
+[2026-01-02 15:41:47] [INFO] [SuperModeloFinanceiro] - [ProcessadorLOB] Validação concluída. Shape: (5000, 57)
+[2026-01-02 15:41:47] [INFO] [SuperModeloFinanceiro] - Etapa 1.1: Carregamento de Dados Forex
+[2026-01-02 15:41:47] [INFO] [SuperModeloFinanceiro] - Inicializando ForexDataLoader...
+[2026-01-02 15:41:47] [WARNING] [SuperModeloFinanceiro] - Dados Forex não encontrados. Gerando dados sintéticos (Random Walk Correlacionado).
+[2026-01-02 15:41:47] [INFO] [SuperModeloFinanceiro] - Calculando indicadores técnicos na coluna: mid_price
+[2026-01-02 15:41:48] [INFO] [SuperModeloFinanceiro] - Etapa 2: Inicialização do Ambiente
+[2026-01-02 15:41:48] [INFO] [SuperModeloFinanceiro] - Ambiente de Mercado iniciado. Steps totais: 4800
+[2026-01-02 15:41:48] [INFO] [SuperModeloFinanceiro] - Etapa 3: Inicialização do Agente (Transformer + PPO)
+[2026-01-02 15:41:48] [INFO] [SuperModeloFinanceiro] - Inicializando Agente Base: Obs=(60, 79), Actions=3
+[2026-01-02 15:41:50] [INFO] [SuperModeloFinanceiro] - Codificação Posicional inicializada: d_model=128, max_len=60
+[2026-01-02 15:41:50] [INFO] [SuperModeloFinanceiro] - Multi-Head Attention inicializada: 4 cabeças, d_head=32
+[2026-01-02 15:41:50] [INFO] [SuperModeloFinanceiro] - Multi-Head Attention inicializada: 4 cabeças, d_head=32
+[2026-01-02 15:41:50] [INFO] [SuperModeloFinanceiro] - Multi-Head Attention inicializada: 4 cabeças, d_head=32
+[2026-01-02 15:41:50] [INFO] [SuperModeloFinanceiro] - Transformer Encoder criado: 3 camadas, input_dim=79 -> d_model=128
+[2026-01-02 15:41:50] [INFO] [SuperModeloFinanceiro] - Agregador de Features inicializado. Input Total: 136 -> Output: 512
+[2026-01-02 15:41:50] [INFO] [SuperModeloFinanceiro] - Transformer Policy construída com sucesso.
+[2026-01-02 15:41:50] [INFO] [SuperModeloFinanceiro] - Etapa 4: Loop de Treinamento
+[2026-01-02 15:46:11] [INFO] [SuperModeloFinanceiro] - Sistema de Logging inicializado com sucesso.
+[2026-01-02 15:46:11] [INFO] [SuperModeloFinanceiro] - Inicializando MacroDataLoader...
+[2026-01-02 15:47:43] [INFO] [SuperModeloFinanceiro] - Sistema de Logging inicializado com sucesso.
+[2026-01-02 15:47:43] [INFO] [SuperModeloFinanceiro] - Iniciando Pipeline de Treinamento...
+[2026-01-02 15:47:43] [INFO] [SuperModeloFinanceiro] - Sementes de reprodutibilidade definidas para: 42
+[2026-01-02 15:47:43] [INFO] [SuperModeloFinanceiro] - Etapa 1: Carregamento de Dados
+[2026-01-02 15:47:43] [INFO] [SuperModeloFinanceiro] - Inicializando ProcessadorLOB...
+[2026-01-02 15:47:43] [WARNING] [SuperModeloFinanceiro] - Arquivo LOB /home/luiztiagowilcke188/Área de trabalho/ModeloMercadoFinanceiro/data/lob_data.csv não encontrado. Gerando dados sintéticos.
+[2026-01-02 15:47:43] [INFO] [SuperModeloFinanceiro] - Gerando dados LOB sintéticos...
+[2026-01-02 15:47:43] [INFO] [SuperModeloFinanceiro] - [ProcessadorLOB] Validação concluída. Shape: (5000, 57)
+[2026-01-02 15:47:43] [INFO] [SuperModeloFinanceiro] - Etapa 1.1: Carregamento de Dados Forex
+[2026-01-02 15:47:43] [INFO] [SuperModeloFinanceiro] - Inicializando ForexDataLoader...
+[2026-01-02 15:47:43] [WARNING] [SuperModeloFinanceiro] - Dados Forex não encontrados. Gerando dados sintéticos (Random Walk Correlacionado).
+[2026-01-02 15:47:43] [INFO] [SuperModeloFinanceiro] - Etapa 1.2: Carregamento de Dados Macro
+[2026-01-02 15:47:43] [INFO] [SuperModeloFinanceiro] - Inicializando MacroDataLoader...
+[2026-01-02 15:47:43] [WARNING] [SuperModeloFinanceiro] - Dados Macro não encontrados. Gerando dados sintéticos aleatórios (Random Walk).
+[2026-01-02 15:48:01] [INFO] [SuperModeloFinanceiro] - Sistema de Logging inicializado com sucesso.
+[2026-01-02 15:48:01] [INFO] [SuperModeloFinanceiro] - Iniciando Pipeline de Treinamento...
+[2026-01-02 15:48:01] [INFO] [SuperModeloFinanceiro] - Sementes de reprodutibilidade definidas para: 42
+[2026-01-02 15:48:01] [INFO] [SuperModeloFinanceiro] - Etapa 1: Carregamento de Dados
+[2026-01-02 15:48:01] [INFO] [SuperModeloFinanceiro] - Inicializando ProcessadorLOB...
+[2026-01-02 15:48:01] [WARNING] [SuperModeloFinanceiro] - Arquivo LOB /home/luiztiagowilcke188/Área de trabalho/ModeloMercadoFinanceiro/data/lob_data.csv não encontrado. Gerando dados sintéticos.
+[2026-01-02 15:48:01] [INFO] [SuperModeloFinanceiro] - Gerando dados LOB sintéticos...
+[2026-01-02 15:48:01] [INFO] [SuperModeloFinanceiro] - [ProcessadorLOB] Validação concluída. Shape: (5000, 57)
+[2026-01-02 15:48:01] [INFO] [SuperModeloFinanceiro] - Etapa 1.1: Carregamento de Dados Forex
+[2026-01-02 15:48:01] [INFO] [SuperModeloFinanceiro] - Inicializando ForexDataLoader...
+[2026-01-02 15:48:01] [WARNING] [SuperModeloFinanceiro] - Dados Forex não encontrados. Gerando dados sintéticos (Random Walk Correlacionado).
+[2026-01-02 15:48:01] [INFO] [SuperModeloFinanceiro] - Etapa 1.2: Carregamento de Dados Macro
+[2026-01-02 15:48:01] [INFO] [SuperModeloFinanceiro] - Inicializando MacroDataLoader...
+[2026-01-02 15:48:01] [WARNING] [SuperModeloFinanceiro] - Dados Macro não encontrados. Gerando dados sintéticos aleatórios (Random Walk).
+[2026-01-02 15:48:01] [INFO] [SuperModeloFinanceiro] - Calculando indicadores técnicos na coluna: mid_price
+[2026-01-02 15:48:02] [INFO] [SuperModeloFinanceiro] - Etapa 2: Inicialização do Ambiente
+[2026-01-02 15:48:02] [INFO] [SuperModeloFinanceiro] - Ambiente de Mercado iniciado. Steps totais: 4800
+[2026-01-02 15:48:02] [INFO] [SuperModeloFinanceiro] - Etapa 3: Inicialização do Agente (Transformer + PPO)
+[2026-01-02 15:48:02] [INFO] [SuperModeloFinanceiro] - Inicializando Agente Base: Obs=(60, 95), Actions=3
+[2026-01-02 15:48:03] [INFO] [SuperModeloFinanceiro] - Codificação Posicional inicializada: d_model=128, max_len=60
+[2026-01-02 15:48:03] [INFO] [SuperModeloFinanceiro] - Multi-Head Attention inicializada: 4 cabeças, d_head=32
+[2026-01-02 15:48:03] [INFO] [SuperModeloFinanceiro] - Multi-Head Attention inicializada: 4 cabeças, d_head=32
+[2026-01-02 15:48:03] [INFO] [SuperModeloFinanceiro] - Multi-Head Attention inicializada: 4 cabeças, d_head=32
+[2026-01-02 15:48:03] [INFO] [SuperModeloFinanceiro] - Transformer Encoder criado: 3 camadas, input_dim=95 -> d_model=128
+[2026-01-02 15:48:03] [INFO] [SuperModeloFinanceiro] - Agregador de Features inicializado. Input Total: 136 -> Output: 512
+[2026-01-02 15:48:03] [INFO] [SuperModeloFinanceiro] - Transformer Policy construída com sucesso.
+[2026-01-02 15:48:03] [INFO] [SuperModeloFinanceiro] - Etapa 4: Loop de Treinamento
+[2026-01-02 15:52:27] [INFO] [SuperModeloFinanceiro] - Sistema de Logging inicializado com sucesso.
+[2026-01-02 15:52:28] [INFO] [SuperModeloFinanceiro] - ============================================================
+[2026-01-02 15:52:28] [INFO] [SuperModeloFinanceiro] -    INICIANDO SUPER MODELO DE MercadoFinanceiro (Agentes RL)
+[2026-01-02 15:52:28] [INFO] [SuperModeloFinanceiro] - ============================================================
+[2026-01-02 15:52:28] [INFO] [SuperModeloFinanceiro] - >>> FASE 1: TREINAMENTO <<<
+[2026-01-02 15:52:28] [INFO] [SuperModeloFinanceiro] - Iniciando Pipeline de Treinamento...
+[2026-01-02 15:52:28] [INFO] [SuperModeloFinanceiro] - Sementes de reprodutibilidade definidas para: 42
+[2026-01-02 15:52:28] [INFO] [SuperModeloFinanceiro] - Etapa 1: Carregamento de Dados
+[2026-01-02 15:52:28] [INFO] [SuperModeloFinanceiro] - Inicializando ProcessadorLOB...
+[2026-01-02 15:52:28] [WARNING] [SuperModeloFinanceiro] - Arquivo LOB /home/luiztiagowilcke188/Área de trabalho/ModeloMercadoFinanceiro/data/lob_data.csv não encontrado. Gerando dados sintéticos.
+[2026-01-02 15:52:28] [INFO] [SuperModeloFinanceiro] - Gerando dados LOB sintéticos...
+[2026-01-02 15:52:28] [INFO] [SuperModeloFinanceiro] - [ProcessadorLOB] Validação concluída. Shape: (5000, 57)
+[2026-01-02 15:52:28] [INFO] [SuperModeloFinanceiro] - Etapa 1.1: Carregamento de Dados Forex
+[2026-01-02 15:52:28] [INFO] [SuperModeloFinanceiro] - Inicializando ForexDataLoader...
+[2026-01-02 15:52:28] [WARNING] [SuperModeloFinanceiro] - Dados Forex não encontrados. Gerando dados sintéticos (Random Walk Correlacionado).
+[2026-01-02 15:52:28] [INFO] [SuperModeloFinanceiro] - Etapa 1.2: Carregamento de Dados Macro
+[2026-01-02 15:52:28] [INFO] [SuperModeloFinanceiro] - Inicializando MacroDataLoader...
+[2026-01-02 15:52:28] [WARNING] [SuperModeloFinanceiro] - Dados Macro não encontrados. Gerando dados sintéticos aleatórios (Random Walk).
+[2026-01-02 15:52:28] [INFO] [SuperModeloFinanceiro] - Calculando indicadores técnicos na coluna: mid_price
+[2026-01-02 15:52:29] [INFO] [SuperModeloFinanceiro] - Etapa 2: Inicialização do Ambiente
+[2026-01-02 15:52:29] [INFO] [SuperModeloFinanceiro] - Ambiente de Mercado iniciado. Steps totais: 4800
+[2026-01-02 15:52:29] [INFO] [SuperModeloFinanceiro] - Etapa 3: Inicialização do Agente (Transformer + PPO)
+[2026-01-02 15:52:29] [INFO] [SuperModeloFinanceiro] - Inicializando Agente Base: Obs=(60, 95), Actions=3
+[2026-01-02 15:52:31] [INFO] [SuperModeloFinanceiro] - Codificação Posicional inicializada: d_model=128, max_len=60
+[2026-01-02 15:52:31] [INFO] [SuperModeloFinanceiro] - Multi-Head Attention inicializada: 4 cabeças, d_head=32
+[2026-01-02 15:52:31] [INFO] [SuperModeloFinanceiro] - Multi-Head Attention inicializada: 4 cabeças, d_head=32
+[2026-01-02 15:52:31] [INFO] [SuperModeloFinanceiro] - Multi-Head Attention inicializada: 4 cabeças, d_head=32
+[2026-01-02 15:52:31] [INFO] [SuperModeloFinanceiro] - Transformer Encoder criado: 3 camadas, input_dim=95 -> d_model=128
+[2026-01-02 15:52:31] [INFO] [SuperModeloFinanceiro] - Agregador de Features inicializado. Input Total: 136 -> Output: 512
+[2026-01-02 15:52:31] [INFO] [SuperModeloFinanceiro] - Transformer Policy construída com sucesso.
+[2026-01-02 15:52:31] [INFO] [SuperModeloFinanceiro] - Etapa 4: Loop de Treinamento
+[2026-01-02 15:55:22] [INFO] [SuperModeloFinanceiro] - Sistema de Logging inicializado com sucesso.
+[2026-01-02 15:55:51] [INFO] [SuperModeloFinanceiro] - Sistema de Logging inicializado com sucesso.
+[2026-01-02 15:55:51] [INFO] [SuperModeloFinanceiro] - Gerando dashboard interativo...
+[2026-01-02 15:55:52] [INFO] [SuperModeloFinanceiro] - Dashboard salvo em: /home/luiztiagowilcke188/Área de trabalho/ModeloMercadoFinanceiro/results/dashboard_verificacao_rapida.html

@@ -1,0 +1,44 @@
+# Dependências do Projeto ModeloMercadoFinanceiro
+# Multi-Agent Deep RL with Transformer-Based Feature Extraction
+
+# Processamento de Dados Numéricos
+numpy>=1.24.0
+pandas>=2.0.0
+scipy>=1.10.0
+
+# Aprendizado de Máquina e Deep Learning
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+scikit-learn>=1.2.0
+
+# Reinforcement Learning
+gymnasium>=0.28.0
+stable-baselines3>=2.0.0
+
+# Processamento de Linguagem Natural (NLP)
+transformers>=4.30.0
+spacy>=3.5.0
+nltk>=3.8.0
+
+# Visualização de Dados
+matplotlib>=3.7.0
+seaborn>=0.12.0
+plotly>=5.14.0
+
+# Dados Financeiros e Técnicos
+yfinance>=0.2.0
+ta>=0.10.0
+finta>=1.3
+
+# Utilitários e Outros
+tqdm>=4.65.0
+pyyaml>=6.0
+python-dotenv>=1.0.0
+requests>=2.31.0
+joblib>=1.2.0
+
+# Testes e Qualidade de Código
+pytest>=7.3.0
+black>=23.3.0
+flake8>=6.0.0
